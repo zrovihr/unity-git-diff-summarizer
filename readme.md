@@ -46,8 +46,15 @@ Clone the repository and run the script directly:
     python unity_diff_summarizer.py path/to/diff.txt
 
 ### Write output to a file
+
+From staged changes:
     python unity_diff_summarizer.py --staged --output summary.txt
+
+From a piped diff:
     git diff | python unity_diff_summarizer.py - --output summary.txt
+
+From an input diff file:
+    python unity_diff_summarizer.py path/to/diff.txt --output summary.txt
 
 ## Heuristics
 
@@ -69,4 +76,5 @@ Clone the repository and run the script directly:
 
 - Not a full C# parser; uses regex and heuristics
 - Complex refactors may be misidentified
+
 - Asset summaries are name-change only
